@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "tasks": [
+    {
+      "label": "build:data-printer",
+      "type": "shell",
+      "command": "npm run build --workspace data-printer",
+      "group": "build",
+      "problemMatcher": "$tsc"
+    },
+    {
+      "label": "build:data-parser",
+      "type": "shell",
+      "command": "npm run build --workspace data-parser",
+      "group": "build",
+      "problemMatcher": "$tsc"
+    },
+    {
+      "label": "build:all",
+      "dependsOn": [
+        "build:data-printer",
+        "build:data-parser"
+      ],
+      "dependsOrder": "sequence"
+    }
+  ]
+}

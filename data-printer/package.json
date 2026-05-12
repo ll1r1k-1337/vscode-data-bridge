@@ -1,0 +1,29 @@
+{
+  "name": "data-printer",
+  "displayName": "Data Printer",
+  "description": "Provides an extension API and command to print any data.",
+  "publisher": "demo",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./out/extension.js",
+  "activationEvents": [
+    "onCommand:dataPrinter.printData"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "dataPrinter.printData",
+        "title": "Data Printer: Print Data"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "tsc -p ./",
+    "watch": "tsc -p ./ --watch --preserveWatchOutput"
+  }
+}
